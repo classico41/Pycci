@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pastoral Youths Climate Change Initiative (PYCCI)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+      h1 {
+      background-color: green;
+      margin-left: 0px;
+      height: 200px;
+      color: white;
+      text-align: center;
+     }
+      p {
+      color: green;
+      text-align: center;
+     }
+    nav {
+      background-color: #006400;
+      display: flex;
+      padding: 10px;
+      height: 80px;
+      align-items: center;
+    }
+    nav .logo {
+      width: 90px;
+      height: 80px;
+      display: block;
+      align-items: left;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      align-items: right;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 20px;
+      background: green;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+     h1 {
+      background-color: green;
+      margin-left: 0px;
+      height: auto;
+      color: white;
+      text-align: center;
+     }
+     p {
+      color: green;
+      text-align: left;
+     }
+    h2 {
+      color: white;
+      margin-top: 40px;
+      text-align: center;
+    }
+    button{
+      text-align: center;
+      background-color:red;
+    }
+    h3 {
+      margin-top: 20px;
+      color: #006400;
+    }
+
+    p, ul {
+      margin: 10px 0;
+      color:white;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .adopted {
+      margin: 30px 0;
+      font-style: italic;
+      text-align: center;
+  
+  }
+
+    footer {
+      background-color: #006400;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 160px;
+    }
+    p {
+      color: white;
+      text-align: center;
+    }
+
+    button {
+      background-color:black;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+
+    button:hover {
+      background-color: yellow;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <img src="logo.jpg" alt="PYCCI" class="logo">
+  <a href="main.html">HOME</a>
+  <a href="about.html">ABOUT US</a>
+  <a href="services.html">WHAT WE DO</a>
+  <a href="programs.html">PROGRAMS</a>
+  <a href="activities.html">ACTIVITIES</a>
+  <a href="contact.html">CONTACT US</a>
+</nav>
+<div class="container" id="content">
+        <section id="Contact Us">
+          <h1>Contact Us</h1>
+      <p><b>+254 7200 117 59.</b></p>
+      <p><b>pccicbo@gmail.com</b></p>
+        <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+</div>
+
+<footer>
+  <button onclick="printPage()">Print Document</button>
+  <button onclick="">Support Us</button>
+  <p>&copy; 2025 PYCCI. All rights reserved.</p>
+</footer>
+
+<script>
+  function printPage() {
+    window.print();
+  }
+</script>
+
+</body>
+</html>
